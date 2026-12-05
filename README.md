@@ -2,9 +2,9 @@
 <p align="center">
 <img alt="Static Badge" src="https://img.shields.io/badge/atabook-b66b3e?style=for-the-badge&link=https%3A%2F%2Fn4dthoryxhihi.atabook.org%2F">
 
-${\textsf{\color{#2B5864} Not really, i annoy people }}$ 
-<p align="center">
-  <img width="650" height="650" src="Untitled design-Photoroom.png">
+${\textsf{\color{#B66B3E}Cả ngày hôm nay vẫn như thế này }}$ 
+
+${\textsf{\color{#2B5864}Lội dòng thời gian qua những kẽ tay }}$ 
 
   <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
